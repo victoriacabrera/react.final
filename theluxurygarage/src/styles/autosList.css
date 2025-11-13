@@ -278,9 +278,9 @@ body {
 .social-icons {
   position: absolute;
   left: 80px;
-  top: 176px;
+  top: 100px;
   display: flex;
-  gap: 8px;
+  gap: 20px;
 }
 
 .social-icon {
