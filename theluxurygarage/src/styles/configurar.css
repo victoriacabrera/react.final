@@ -1,0 +1,159 @@
+body {
+  background-color: #000;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+.config-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #000;
+}
+
+.config-header img {
+  height: 60px;
+}
+
+.btn-volver {
+  background: #b1893a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn-volver:hover {
+  background: #caa24f;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.config-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin: 40px;
+  gap: 30px;
+}
+
+/* PREVIEW AUTO */
+.config-preview {
+  width: 600px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end; /* 🔹 Alinea la imagen hacia abajo */
+  background-color: #000; /* Fondo negro, combina mejor con los autos */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding-bottom: 20px; /* pequeño margen inferior visual */
+}
+
+.config-preview img {
+  width: auto;
+  height: 90%; /* ajusta la escala visual */
+  object-fit: contain;
+  object-position: bottom center; /* 🔹 asegura que el auto se “apoye” abajo */
+  transition: transform 0.3s ease;
+}
+
+.config-preview img:hover {
+  transform: scale(1.03);
+}
+
+/* PANEL DE CONFIGURACIÓN */
+.config-panel {
+  flex: 0.8;
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  border: 3px solid #b1893a;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.config-panel h3 {
+  color: #fff;
+  margin-bottom: 5px;
+}
+.config-panel label {
+  color: #b1893a;
+  margin-top: 10px;
+}
+.config-panel select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* LLANTAS */
+.llantas-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.llanta-item {
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 10px;
+  transition: border 0.3s, transform 0.3s;
+  background-color: #111;
+  width: 100px;
+}
+
+.llanta-item:hover {
+  transform: scale(1.05);
+}
+
+.llanta-item.selected {
+  border: 2px solid #b1893a;
+}
+
+.llanta-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 5px;
+}
+
+.llanta-item p {
+  font-size: 0.8rem;
+  color: #fff;
+  margin: 0;
+}
+
+/* PRECIO Y BOTÓN */
+.precio {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #fff;
+}
+.btn-confirmar {
+  background: #b1893a;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+.btn-confirmar:hover {
+  background: #caa24f;
+}

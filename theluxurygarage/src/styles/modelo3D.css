@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+/* HEADER */
+header.contacto-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #000;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+}
+
+header.contacto-header .left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+header.contacto-header img {
+  height: 50px;
+}
+
+header.contacto-header a {
+  background: #b1893a;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  margin-right: 30px;
+}
+
+header.contacto-header a:hover {
+  background: #cf9f4a;
+}
+
+/* MAIN */
+.main3D {
+  margin-top: 100px;
+  padding: 2rem;
+}
+
+.main3D h1 {
+  color: rgb(177, 137, 58);
+  margin-bottom: 2rem;
+}
+
+/* VIEWER */
+.viewer {
+  width: 90%;
+  margin: auto;
+  border: 2px solid rgb(177, 137, 58);
+  border-radius: 10px;
+  overflow: hidden;
+  height: 500px;
+}
+
+.viewer iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}

@@ -1,0 +1,181 @@
+/* ---------- HEADER (idéntico al de Test Drive) ---------- */
+header.reg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 65px;
+  background: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+}
+
+header.reg .left img {
+  height: 45px;
+  display: block;
+}
+
+header.reg a {
+  background: #b1893a;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+header.reg a:hover {
+  background: #cf9f4a;
+}
+
+/* ---------- FORMULARIO ---------- */
+body {
+  height: 100%;
+  background: #000;
+  font-family: "Inter", sans-serif;
+  color: #fff;
+}
+
+/* centrado vertical/horizontal del formulario */
+.form-container {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  margin-top: 40px;
+}
+
+.form-container form {
+  background: #111;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(207, 159, 74, 0.25);
+  max-width: 420px;
+  width: 100%;
+  border: 1px solid #b1893a;
+}
+
+.form-container form h2 {
+  color: #b1893a;
+  font-size: 1.8rem;
+  text-align: left;
+  margin-bottom: 6px;
+}
+
+.form-container form h3 {
+  color: #ddd;
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+/* Fieldset / legend */
+.form-container fieldset {
+  border: 1px solid #333;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+.form-container legend {
+  font-weight: bold;
+  color: #cf9f4a;
+  padding: 0 8px;
+}
+
+/* Labels + inputs */
+.form-container label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  margin-bottom: 10px;
+  background: #222;
+  color: #fff;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+  border-color: #b1893a;
+  box-shadow: 0 0 6px rgba(177, 137, 58, 0.4);
+}
+
+/* Radios / checkboxes */
+.form-container input[type="radio"],
+.form-container input[type="checkbox"] {
+  width: auto;
+  margin-right: 6px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.radio-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #ddd;
+  font-size: 0.95rem;
+}
+
+/* Botón principal */
+.form-container button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  background: #b1893a;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.05s ease;
+}
+.form-container button[type="submit"]:hover {
+  background: #cf9f4a;
+}
+.form-container button[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 480px) {
+  header.reg {
+    padding: 10px 14px;
+    height: 72px;
+  }
+  .form-container {
+    padding: 20px 12px;
+    min-height: calc(100vh - 72px);
+  }
+  .form-container form {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,236 @@
+/* ============ AUTOS (detalle / configurar) ============ */
+:root {
+  --gold: rgb(177, 137, 58);
+  --bg: #000;
+  --text: #fff;
+  --muted: #bdbdbd;
+  --card: #111;
+  --card-border: #242424;
+  --chip: #1a1a1a;
+  --price-bg: #5b0f10; /* rojo oscuro del cartel de precio */
+  --btn-red: #601113; /* botón rojo */
+  --btn-red-hover: #761618;
+}
+
+/* contenedor general: dos columnas (imagen | contenido) */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 24px 60px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: start;
+}
+
+/* botón volver (arriba a la izquierda) */
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 12px 0 0;
+}
+.button {
+  background: var(--btn-red);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--btn-red-hover);
+}
+
+/* imagen del auto (columna izquierda) */
+.car-image {
+  display: grid;
+  place-items: center;
+  min-height: 420px;
+}
+.car-image img {
+  width: min(86%, 720px);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.6));
+}
+
+/* títulos y descripción (columna derecha) */
+h1 {
+  font-size: clamp(28px, 4vw, 56px);
+  line-height: 1.1;
+  margin: 6px 0 10px;
+  color: var(--text);
+}
+.auto-desc {
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+
+/* selector de colores (píldoras) */
+.color-selector {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0 18px;
+}
+.color-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 2px solid #232323;
+  box-shadow: 0 0 0 2px #000 inset;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.color-circle:hover {
+  transform: translateY(-1px);
+}
+.color-circle.sel {
+  box-shadow: 0 0 0 2px #fff inset;
+}
+
+/* grid de especificaciones (2 x 2) */
+.specs-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 14px 0 12px;
+}
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 6px 0 18px;
+}
+.spec-card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 16px;
+}
+.spec-card .label {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+.spec-card .value {
+  color: #fff;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+/* cartel de precio rojo */
+.price-card {
+  background: var(--price-bg);
+  border-radius: 18px;
+  padding: 18px 22px;
+  margin: 8px 0 20px;
+  color: #fff;
+  display: grid;
+  gap: 6px;
+}
+.price-card .label {
+  font-weight: 600;
+  opacity: 0.9;
+}
+.price-card .value {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 900;
+  letter-spacing: 0.4px;
+}
+
+/* acciones (cotización / 3D) */
+.action-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.btn-primary {
+  background: var(--btn-red);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background: var(--btn-red-hover);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  padding: 12px 16px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-outline:hover {
+  background: #111;
+  border-color: #5b5b5b;
+}
+
+/* ======= configuración (selector) reutiliza estilos ======= */
+.config-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+}
+.config-left .config-image {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 18px;
+}
+.config-panel.card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 18px;
+}
+.field {
+  display: grid;
+  gap: 6px;
+  margin: 12px 0;
+}
+.field label {
+  color: var(--muted);
+  font-weight: 600;
+}
+.field select {
+  background: #0f0f0f;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 1080px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  .car-image {
+    order: 1;
+    min-height: 360px;
+  }
+  .action-buttons {
+    grid-template-columns: 1fr;
+  }
+  .config-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .specs-grid {
+    grid-template-columns: 1fr;
+  }
+  .car-image img {
+    width: 92%;
+  }
+}
